@@ -1,0 +1,100 @@
+{
+  "receipts_scored": 120,
+  "merchant_accuracy": 1.0,
+  "total_accuracy_within_2c": 1.0,
+  "category_accuracy": 0.942,
+  "blank_tip_recall": 1.0,
+  "misses": [
+    {
+      "file": "bulk_0009.jpg",
+      "got": [
+        "SKYPORT PARKING",
+        19.27,
+        "vehicle"
+      ],
+      "want": [
+        "SKYPORT PARKING",
+        19.27,
+        "travel"
+      ]
+    },
+    {
+      "file": "bulk_0019.png",
+      "got": [
+        "PACKETMAIL PRO",
+        56.77,
+        "travel"
+      ],
+      "want": [
+        "PACKETMAIL PRO",
+        56.77,
+        "software"
+      ]
+    },
+    {
+      "file": "bulk_0042.jpg",
+      "got": [
+        "SKYPORT PARKING",
+        63.89,
+        "vehicle"
+      ],
+      "want": [
+        "SKYPORT PARKING",
+        63.89,
+        "travel"
+      ]
+    },
+    {
+      "file": "bulk_0048.pdf",
+      "got": [
+        "SKYPORT PARKING",
+        78.72,
+        "vehicle"
+      ],
+      "want": [
+        "SKYPORT PARKING",
+        78.72,
+        "travel"
+      ]
+    },
+    {
+      "file": "bulk_0050.jpg",
+      "got": [
+        "CITYLINK RAIL",
+        20.75,
+        "vehicle"
+      ],
+      "want": [
+        "CITYLINK RAIL",
+        20.75,
+        "travel"
+      ]
+    },
+    {
+      "file": "bulk_0085.jpg",
+      "got": [
+        "TALLYBOOK APP",
+        12.21,
+        "travel"
+      ],
+      "want": [
+        "TALLYBOOK APP",
+        12.21,
+        "software"
+      ]
+    },
+    {
+      "file": "bulk_0109.png",
+      "got": [
+        "SKYPORT PARKING",
+        74.43,
+        "vehicle"
+      ],
+      "want": [
+        "SKYPORT PARKING",
+        74.43,
+        "travel"
+      ]
+    }
+  ]
+}

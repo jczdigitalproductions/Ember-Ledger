@@ -1,0 +1,244 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "app_title": "Muse Ember Ledger — AI Tax-Aware Receipt & Expense Engine",
+  "archetype": "ARCHETYPE 1: ORGANIC & EARTHY / TACTILE TAX STUDIO (Editorial Warm Sand + Deep Forest Emerald + Terracotta Alert)",
+  "theme_strategy": "Light mode primary with warm slate/sand matte textures and deep obsidian/emerald accents. A tax & expense precision app that blends Swiss layout discipline with tactile botanical warmth (warm slate stone, rich moss/emerald ledger accents, terracotta attention highlights).",
+  "fonts": {
+    "heading": "Manrope Variable",
+    "body": "Instrument Sans Variable",
+    "mono": "JetBrains Mono Variable",
+    "imports": [
+      "@import \"@fontsource-variable/manrope\";",
+      "@import \"@fontsource-variable/instrument-sans\";",
+      "@import \"@fontsource-variable/jetbrains-mono\";"
+    ],
+    "css_theme_vars": {
+      "--font-heading": "'Manrope Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "--font-sans": "'Instrument Sans Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "--font-mono": "'JetBrains Mono Variable', monospace"
+    }
+  },
+  "typography": {
+    "scale_px": {
+      "display": 56,
+      "h1": 42,
+      "h2": 30,
+      "h3": 22,
+      "body": 16,
+      "caption": 14
+    },
+    "rules": {
+      "display": "text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-stone-900 leading-[1.1]",
+      "h1": "text-3xl sm:text-4xl font-bold tracking-tight text-stone-900",
+      "h2": "text-2xl sm:text-3xl font-semibold tracking-tight text-stone-900",
+      "h3": "text-lg sm:text-xl font-semibold tracking-tight text-stone-800",
+      "body": "text-base font-normal leading-relaxed text-stone-700",
+      "body_muted": "text-sm text-stone-600 font-normal leading-normal",
+      "caption": "text-xs font-medium tracking-wide uppercase text-stone-500",
+      "stat_number": "font-mono font-bold tracking-tight text-stone-950",
+      "code_rationale": "font-mono text-xs sm:text-sm leading-relaxed text-emerald-950 bg-emerald-50/80 px-2.5 py-1.5 rounded-md border border-emerald-200"
+    }
+  },
+  "colors": {
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#F9F8F5",
+        "on_bg": "#1C1917",
+        "on_bg_muted": "#57534E",
+        "roles": {
+          "border": "#E7E5E4",
+          "link": "#0F766E",
+          "error": "#B91C1C",
+          "warning": "#C2410C",
+          "success": "#047857",
+          "accent_highlight": "#0F5132"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#1C1917",
+        "on_bg_muted": "#57534E",
+        "roles": {
+          "border": "#E7E5E4",
+          "border_hover": "#D6D3D1",
+          "subtle_bg": "#F5F5F4"
+        }
+      },
+      {
+        "name": "metric_card_emerald",
+        "kind": "solid",
+        "bg": "#F0FDF4",
+        "on_bg": "#14532D",
+        "on_bg_muted": "#166534",
+        "roles": {
+          "border": "#BBF7D0",
+          "icon": "#15803D"
+        }
+      },
+      {
+        "name": "metric_card_terracotta",
+        "kind": "solid",
+        "bg": "#FFF7ED",
+        "on_bg": "#7C2D12",
+        "on_bg_muted": "#9A3412",
+        "roles": {
+          "border": "#FED7AA",
+          "badge": "#EA580C"
+        }
+      },
+      {
+        "name": "rule_pill",
+        "kind": "solid",
+        "bg": "#ECFDF5",
+        "on_bg": "#065F46",
+        "on_bg_muted": "#047857"
+      },
+      {
+        "name": "missing_flag_pill",
+        "kind": "solid",
+        "bg": "#FEF2F2",
+        "on_bg": "#991B1B",
+        "on_bg_muted": "#B91C1C"
+      },
+      {
+        "name": "dropzone_active",
+        "kind": "solid",
+        "bg": "#F0FDF4",
+        "on_bg": "#166534",
+        "on_bg_muted": "#15803D"
+      },
+      {
+        "name": "inverse",
+        "kind": "solid",
+        "bg": "#1C1917",
+        "on_bg": "#FAFAF9",
+        "on_bg_muted": "#D6D3D1",
+        "roles": {
+          "accent": "#34D399",
+          "border": "#292524"
+        }
+      },
+      {
+        "name": "header_glass",
+        "kind": "glass",
+        "contrast_against": "#F9F8F5",
+        "guarantee": "backdrop-blur-xl bg-[#F9F8F5]/85 border-b border-stone-200",
+        "on_bg": "#1C1917",
+        "on_bg_muted": "#57534E"
+      }
+    ],
+    "accent": "#0F766E",
+    "on_accent": "#FFFFFF",
+    "accent_hover": "#115E59",
+    "brand_amber": "#D97706",
+    "brand_terracotta": "#C2410C"
+  },
+  "entry_surfaces": {
+    "/": "Asymmetric studio command center — unified single-page expense ledger with top interactive snap/drop receipt intake & AI reasoning chamber, live tax-time deductible breakdown metrics, and deep audit-ready ledger table with inline missing-info completion."
+  },
+  "layouts_and_grids": {
+    "page_structure": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8",
+    "header": "sticky top-0 z-40 w-full backdrop-blur-xl bg-[#F9F8F5]/90 border-b border-stone-200 px-4 sm:px-8 py-3.5 flex items-center justify-between",
+    "top_grid": "grid grid-cols-1 lg:grid-cols-12 gap-6 items-start",
+    "intake_zone": "lg:col-span-5 flex flex-col gap-4",
+    "tax_summary_zone": "lg:col-span-7 flex flex-col gap-4",
+    "ledger_section": "w-full space-y-4"
+  },
+  "components": {
+    "header": {
+      "path": "frontend/src/components/HeaderNav.tsx",
+      "details": "Displays Muse Ember brand mark (tactile flame/feather emblem), real-time tax season banner (e.g. 'Tax Year 2026 Active • IRC §274 Compliance Engine'), total receipts badge, currency indicator, and quick 'Snap / Upload' or 'Demo Receipts' toggle buttons with data-testid='app-header'."
+    },
+    "receipt_intake": {
+      "path": "frontend/src/components/ReceiptDropzone.tsx",
+      "details": "Dual-mode intake: drag & drop receipt PDF/image or click 'Snap Receipt (Camera)' with webcam/mobile capture simulation and file picker. Shows dragover states, live file preview thumbnail, receipt sample loader (Business Dinner, Software SaaS Invoice, Flight/Hotel Travel, Office Supplies, Coffee Meeting), and Muse Ember extraction animation states: scanning -> extracting amounts -> checking IRS rules -> appending to ledger."
+    },
+    "extraction_progress": {
+      "path": "frontend/src/components/ExtractionLiveStatus.tsx",
+      "details": "Displays step-by-step extraction telemetry: 'Extracting Merchant & Date...', 'Auditing Tax & Tip breakdown...', 'Applying IRC §274(n) 50% meals rule & IRC §162 ordinary/necessary rules...', 'Saved directly to ledger without gatekeeping'."
+    },
+    "tax_running_total": {
+      "path": "frontend/src/components/TaxDeductibleSummary.tsx",
+      "details": "High-impact financial command card showing: 1) Total Gross Expenses, 2) Total Estimated Tax Deductible ($ and overall effective %), 3) Potential Tax Savings at 28%/32% tax bracket estimate, 4) Category-by-category deduction progress bars (Meals 50%, Software 100%, Travel 100%, Office 100%), and 5) 'Missing Info Attention Counter' (e.g., 2 receipts need tip verification or business attendee purpose)."
+    },
+    "expense_ledger_table": {
+      "path": "frontend/src/components/ExpenseLedgerTable.tsx",
+      "details": "Interactive rich table with filtering by category, search by merchant, sorting by date/amount/deductible, and filter by 'Needs attention / Missing info'. Columns: Date, Merchant & Receipt thumbnail, Category & Subtotal/Tax/Tip breakdown, Total Amount, Deductible Share (with rule badge, e.g. '50% §274(n)' or '100% §162'), 'Shows Its Work' rationale drawer/popover, Missing info alert with one-click inline resolver, and Actions (Edit, Delete, View Receipt)."
+    },
+    "shows_its_work_drawer": {
+      "path": "frontend/src/components/RationaleModal.tsx",
+      "details": "Explains exactly why the AI assigned the deductible percentage. Cites legal code (e.g., 'IRC §274(n)(1) limits business meals with clients or while traveling to 50% deduction. Tip of $18.00 is prorated at 50%. Total deductible: $59.40'). Displays confidence score, extracted line items, and audit trail."
+    },
+    "inline_missing_resolver": {
+      "path": "frontend/src/components/InlineMissingResolver.tsx",
+      "details": "Allows instant inline filling of missing pieces without complex modal hops: add missing Tip amount, select attendees ('Client: Sarah Jenkins, Pitch review'), or specify Business Purpose with 1-click presets ('Client Retention', 'Quarterly Planning', 'Remote Team Offsite')."
+    },
+    "edit_entry_dialog": {
+      "path": "frontend/src/components/EditExpenseDialog.tsx",
+      "details": "Shadcn Dialog allowing full editing of merchant, date, subtotal, tax, tip, category, deductible %, custom rationale, and business notes with automatic recalculation of deductible amounts."
+    },
+    "sample_receipts_bar": {
+      "path": "frontend/src/components/QuickSampleReceipts.tsx",
+      "details": "One-click test receipts with realistic diverse tax cases: 1) Blue Ribbon Sushi (Business Meal - 50% §274(n), tip present), 2) Starbucks Coffee (Coffee chat - missing attendee/purpose flag), 3) Figma Annual Subscription (Software - 100% §162), 4) Delta Air Lines Flight (Travel - 100% §162), 5) Bistro Client Dinner (Missing tip line - flagged for user confirmation)."
+    }
+  },
+  "tax_deductible_rules": {
+    "meals_entertainment": {
+      "rule_code": "IRC §274(n)",
+      "rate": 0.50,
+      "title": "Business Meals (50% Deductible)",
+      "rationale": "Under IRC §274(n), ordinary and necessary food and beverage expenses incurred while traveling away from home or entertaining clients/colleagues for business are strictly 50% deductible."
+    },
+    "software_saas": {
+      "rule_code": "IRC §162(a)",
+      "rate": 1.00,
+      "title": "Software & Digital Tools (100% Deductible)",
+      "rationale": "100% fully deductible business expense under IRC §162 as ordinary and necessary operational software."
+    },
+    "travel_lodging": {
+      "rule_code": "IRC §162(a)(2)",
+      "rate": 1.00,
+      "title": "Business Travel & Lodging (100% Deductible)",
+      "rationale": "100% deductible for airfare, hotel, and transit required for bona fide business travel away from tax home."
+    },
+    "office_equipment": {
+      "rule_code": "IRC §162 / §179",
+      "rate": 1.00,
+      "title": "Office Supplies & Equipment (100% Deductible)",
+      "rationale": "De minimis safe harbor expensing allows 100% immediate deduction for office supplies and equipment under §179."
+    },
+    "personal_commute": {
+      "rule_code": "IRC §262",
+      "rate": 0.00,
+      "title": "Personal / Non-Deductible (0%)",
+      "rationale": "Personal, living, or family expenses including regular daily commuting are non-deductible under IRC §262."
+    }
+  },
+  "motion": {
+    "principles": "Subtle, weighted transitions that feel tactile and instantaneous. Never flashy or sluggish.",
+    "hover": "transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease",
+    "card_hover": "hover:-translate-y-0.5 hover:shadow-md transition-all duration-200",
+    "drawer": "spring-based smooth slide from right or fade scale modal",
+    "pulse_scan": "gentle emerald scan line pulse during AI extraction"
+  },
+  "accessibility": {
+    "contrast_target": "WCAG AA (minimum 4.5:1 text contrast on every surface)",
+    "focus_rings": "focus-visible:ring-2 focus-visible:ring-emerald-600 focus-visible:ring-offset-2",
+    "data_testids": "All buttons, inputs, dropzones, summary counters, ledger rows, and modals MUST include explicit data-testid attributes (e.g. data-testid='upload-receipt-btn', data-testid='ledger-row-1', data-testid='missing-flag-badge', data-testid='total-deductible-stat', data-testid='shows-work-btn').",
+    "reduced_motion": "Wrap non-essential animations with motion-reduce checks."
+  },
+  "instructions_to_main_agent": [
+    "1. BACKEND & DB: In /app/backend, enhance routers/ledger.py and models/ledger.py to support storing expenses with fields: id, merchant, date, category, subtotal, tax, tip, total, deductible_percentage, deductible_amount, irc_rule_code, rationale, missing_flags (array: e.g. ['missing_tip', 'missing_business_purpose']), business_purpose, attendees, receipt_url, created_at.",
+    "2. AI EXTRACTOR (Muse Ember): Build an extraction endpoint (/api/extract or /api/ledger/extract) that simulates or parses uploaded receipts/invoices. Include pre-baked high-accuracy parsing rules that calculate subtotal + tax + tip, categorize accurately, enforce IRC §274(n) 50% on meals, flag missing tip or missing business purpose, and automatically compute deductible_amount = (subtotal + tax + tip) * (deductible_percentage / 100).",
+    "3. NO GATEKEEPING REVIEW STEP: Per user instruction, uploaded receipts save straight to the ledger automatically with AI suggestions, and can be edited later directly in the ledger.",
+    "4. SEED DATA: Provide 6-8 rich initial ledger entries in backend/seed.py representing real tax cases (e.g. Nobu client dinner at 50% with missing purpose flag, GitHub Enterprise annual at 100%, Uber to airport at 100%, Local cafe coffee with missing tip flag, WeWork hotdesk 100%) so the app is immediately alive and populated upon load.",
+    "5. RUNNING TAX-TIME METRICS: Live calculate total expenses, total deductible amount, effective deductible rate, projected tax savings, and missing items count.",
+    "6. INLINE COMPLETION: When a receipt is flagged with missing items, provide an instant inline trigger in the ledger row (e.g. 'Add Purpose' or 'Confirm Tip') allowing 1-click entry update without modal fatigue.",
+    "7. EXPORT CAPABILITY: Provide a 'Download Tax Schedule (CSV / JSON)' button for easy accountant handoff.",
+    "8. THEME & STYLING: Update /app/frontend/src/index.css with the warm organic stone/emerald theme tokens and @fontsource variable imports for Manrope, Instrument Sans, and JetBrains Mono."
+  ]
+}

@@ -1,0 +1,34 @@
+# Dependencies and build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest-tmp-local/
+.venv/
+venv/
+
+# Local configuration and data
+.env
+.env.*
+!.env.example
+backend/data.json
+backend/data.tmp
+backend/receipts/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Live Muse Ember trace and demo ledgers (exported proof lives in docs/trace/)
+backend/traces/
+backend/demo_run/
+demo/receipts_bulk/
+docs/demo/_raw/

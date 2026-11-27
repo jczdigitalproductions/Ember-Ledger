@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.000
+Ember Ledger — a shoebox of receipts in, an audit-ready tax ledger out. Every read is a Muse Ember call.
+
+00:00:05.000 --> 00:00:09.000
+Dropping 16 messy receipts at once: photos, scanned PDFs, a rotated & crumpled one, and an exact re-scan.
+
+00:00:09.000 --> 00:00:19.600
+4 parallel Muse Ember calls (muse-ember-1.0, reasoning: low) — structured JSON straight into the ledger.
+
+00:00:19.600 --> 00:00:23.600
+Done. The identical re-scan was caught by file hash before any model call — no tokens spent on it.
+
+00:00:23.600 --> 00:00:28.500
+Each receipt is categorized with its IRC rule and deductible %. Rows that still need a detail are flagged.
+
+00:00:28.500 --> 00:00:33.500
+Copper Kettle: the health-mandate surcharge is split out, the blank tip line is noticed, and the math is shown.
+
+00:00:33.500 --> 00:00:38.500
+Every entry carries its own token trace: response ID, tokens, reasoning tokens, cost, latency.
+
+00:00:38.500 --> 00:00:45.800
+Missing: tip, business purpose, attendees. Instead of typing — a voice memo goes to Muse Ember as audio.
+
+00:00:45.800 --> 00:00:52.600
+Transcribed and applied: purpose, attendees and the $12 tip. Total and 50% meal deduction recalculated.
+
+00:00:52.600 --> 00:00:57.700
+Party-of-8 dinner: the auto-gratuity is a surcharge line, not a missing tip — the total reconciles to the print.
+
+00:00:57.700 --> 00:01:02.800
+One click shows only what still needs a human: the to-do list for tax time.
+
+00:01:02.800 --> 00:01:07.900
+Total Muse Ember spend for this whole session is shown live in the header — fractions of a cent per receipt.
+
+00:01:07.900 --> 00:01:13.900
+Running deduction, estimated tax savings, and a one-click audit packet (CSV + originals) for the accountant.

@@ -1,0 +1,72 @@
+[
+  {
+    "t": 0.5,
+    "title": "Intro",
+    "caption": "Ember Ledger \u2014 a shoebox of receipts in, an audit-ready tax ledger out. Every read is a Muse Ember call."
+  },
+  {
+    "t": 5.0,
+    "title": "Batch intake",
+    "caption": "Dropping 16 messy receipts at once: photos, scanned PDFs, a rotated & crumpled one, and an exact re-scan."
+  },
+  {
+    "t": 9.0,
+    "title": "Batch intake",
+    "caption": "4 parallel Muse Ember calls (muse-ember-1.0, reasoning: low) \u2014 structured JSON straight into the ledger."
+  },
+  {
+    "t": 19.6,
+    "title": "Results",
+    "caption": "Done. The identical re-scan was caught by file hash before any model call \u2014 no tokens spent on it."
+  },
+  {
+    "t": 23.6,
+    "title": "Ledger",
+    "caption": "Each receipt is categorized with its IRC rule and deductible %. Rows that still need a detail are flagged."
+  },
+  {
+    "t": 28.5,
+    "title": "Show work",
+    "caption": "Copper Kettle: the health-mandate surcharge is split out, the blank tip line is noticed, and the math is shown."
+  },
+  {
+    "t": 33.5,
+    "title": "Trace",
+    "caption": "Every entry carries its own token trace: response ID, tokens, reasoning tokens, cost, latency."
+  },
+  {
+    "t": 38.5,
+    "title": "Voice memo",
+    "caption": "Missing: tip, business purpose, attendees. Instead of typing \u2014 a voice memo goes to Muse Ember as audio."
+  },
+  {
+    "t": 45.8,
+    "title": "Voice memo",
+    "caption": "Transcribed and applied: purpose, attendees and the $12 tip. Total and 50% meal deduction recalculated."
+  },
+  {
+    "t": 52.6,
+    "title": "Edge cases",
+    "caption": "Party-of-8 dinner: the auto-gratuity is a surcharge line, not a missing tip \u2014 the total reconciles to the print."
+  },
+  {
+    "t": 57.7,
+    "title": "Triage",
+    "caption": "One click shows only what still needs a human: the to-do list for tax time."
+  },
+  {
+    "t": 62.8,
+    "title": "Spend",
+    "caption": "Total Muse Ember spend for this whole session is shown live in the header \u2014 fractions of a cent per receipt."
+  },
+  {
+    "t": 67.9,
+    "title": "Handoff",
+    "caption": "Running deduction, estimated tax savings, and a one-click audit packet (CSV + originals) for the accountant."
+  },
+  {
+    "t": 72.9,
+    "title": "End",
+    "caption": ""
+  }
+]

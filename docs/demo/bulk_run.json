@@ -1,0 +1,1570 @@
+{
+  "summary": {
+    "files": 120,
+    "saved": 120,
+    "duplicates_skipped": 0,
+    "errors": [],
+    "needs_detail": 33,
+    "model_calls": 120,
+    "input_tokens": 124818,
+    "output_tokens": 57067,
+    "spent_usd": 0.034132,
+    "usd_per_receipt": 0.000284,
+    "receipts_per_dollar": 3515,
+    "wall_seconds": 38.9,
+    "receipts_per_minute": 185.2,
+    "deductible_found_usd": 5048.25
+  },
+  "results": [
+    {
+      "file": "bulk_0001.png",
+      "status": "saved",
+      "merchant": "NIMBUS NOODLE BAR",
+      "category": "meals",
+      "total": 18.31,
+      "deductible": 9.15,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1459,
+      "cost_usd": 0.00025649,
+      "seconds": 2.5
+    },
+    {
+      "file": "bulk_0002.png",
+      "status": "saved",
+      "merchant": "CORNER COPY CENTER",
+      "category": "office",
+      "total": 9.67,
+      "deductible": 9.67,
+      "missing": [],
+      "tokens": 1370,
+      "cost_usd": 0.00022719,
+      "seconds": 2.0
+    },
+    {
+      "file": "bulk_0003.jpg",
+      "status": "saved",
+      "merchant": "CITYLINK RAIL",
+      "category": "travel",
+      "total": 45.43,
+      "deductible": 45.43,
+      "missing": [],
+      "tokens": 1870,
+      "cost_usd": 0.00046959,
+      "seconds": 3.5
+    },
+    {
+      "file": "bulk_0004.pdf",
+      "status": "saved",
+      "merchant": "CORNER COPY CENTER",
+      "category": "office",
+      "total": 18.59,
+      "deductible": 18.59,
+      "missing": [],
+      "tokens": 1378,
+      "cost_usd": 0.0002233,
+      "seconds": 4.7
+    },
+    {
+      "file": "bulk_0005.jpg",
+      "status": "saved",
+      "merchant": "CORNER COPY CENTER",
+      "category": "office",
+      "total": 75.2,
+      "deductible": 75.2,
+      "missing": [],
+      "tokens": 1652,
+      "cost_usd": 0.00034539,
+      "seconds": 2.1
+    },
+    {
+      "file": "bulk_0006.jpg",
+      "status": "saved",
+      "merchant": "SKETCHGRID STUDIO",
+      "category": "software",
+      "total": 20.91,
+      "deductible": 20.91,
+      "missing": [],
+      "tokens": 1502,
+      "cost_usd": 0.00027879,
+      "seconds": 1.8
+    },
+    {
+      "file": "bulk_0007.pdf",
+      "status": "saved",
+      "merchant": "PETAL & PAW STORE",
+      "category": "personal",
+      "total": 15.99,
+      "deductible": 0.0,
+      "missing": [],
+      "tokens": 1445,
+      "cost_usd": 0.0002568,
+      "seconds": 5.2
+    },
+    {
+      "file": "bulk_0008.jpg",
+      "status": "saved",
+      "merchant": "QUICKLUBE AUTO",
+      "category": "vehicle",
+      "total": 165.55,
+      "deductible": 165.55,
+      "missing": [],
+      "tokens": 1511,
+      "cost_usd": 0.00027489,
+      "seconds": 1.9
+    },
+    {
+      "file": "bulk_0009.jpg",
+      "status": "saved",
+      "merchant": "SKYPORT PARKING",
+      "category": "vehicle",
+      "total": 19.27,
+      "deductible": 19.27,
+      "missing": [],
+      "tokens": 1435,
+      "cost_usd": 0.00025969,
+      "seconds": 2.8
+    },
+    {
+      "file": "bulk_0010.jpg",
+      "status": "saved",
+      "merchant": "OLIVE BRANCH CAFE",
+      "category": "meals",
+      "total": 15.57,
+      "deductible": 7.79,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1522,
+      "cost_usd": 0.00028799,
+      "seconds": 1.8
+    },
+    {
+      "file": "bulk_0011.jpg",
+      "status": "saved",
+      "merchant": "PACKETMAIL PRO",
+      "category": "software",
+      "total": 81.29,
+      "deductible": 81.29,
+      "missing": [],
+      "tokens": 1641,
+      "cost_usd": 0.00033989,
+      "seconds": 1.8
+    },
+    {
+      "file": "bulk_0012.jpg",
+      "status": "saved",
+      "merchant": "PETAL & PAW STORE",
+      "category": "personal",
+      "total": 60.39,
+      "deductible": 0.0,
+      "missing": [],
+      "tokens": 1774,
+      "cost_usd": 0.00040639,
+      "seconds": 2.2
+    },
+    {
+      "file": "bulk_0013.jpg",
+      "status": "saved",
+      "merchant": "RIVERSTONE TAQUERIA",
+      "category": "meals",
+      "total": 19.3,
+      "deductible": 9.65,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1394,
+      "cost_usd": 0.00023159,
+      "seconds": 1.5
+    },
+    {
+      "file": "bulk_0014.jpg",
+      "status": "saved",
+      "merchant": "TALLYBOOK APP",
+      "category": "software",
+      "total": 78.53,
+      "deductible": 78.53,
+      "missing": [],
+      "tokens": 1408,
+      "cost_usd": 0.00022339,
+      "seconds": 1.5
+    },
+    {
+      "file": "bulk_0015.jpg",
+      "status": "saved",
+      "merchant": "TALLYBOOK APP",
+      "category": "software",
+      "total": 82.07,
+      "deductible": 82.07,
+      "missing": [],
+      "tokens": 1424,
+      "cost_usd": 0.00023139,
+      "seconds": 1.7
+    },
+    {
+      "file": "bulk_0016.jpg",
+      "status": "saved",
+      "merchant": "NIMBUS NOODLE BAR",
+      "category": "meals",
+      "total": 16.26,
+      "deductible": 8.13,
+      "missing": [
+        "reconcile",
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1531,
+      "cost_usd": 0.00029249,
+      "seconds": 2.0
+    },
+    {
+      "file": "bulk_0017.pdf",
+      "status": "saved",
+      "merchant": "INKWELL STATIONERS",
+      "category": "office",
+      "total": 76.42,
+      "deductible": 76.42,
+      "missing": [],
+      "tokens": 1543,
+      "cost_usd": 0.0002766,
+      "seconds": 4.6
+    },
+    {
+      "file": "bulk_0018.png",
+      "status": "saved",
+      "merchant": "CITYLINK RAIL",
+      "category": "travel",
+      "total": 17.45,
+      "deductible": 17.45,
+      "missing": [],
+      "tokens": 1496,
+      "cost_usd": 0.00029019,
+      "seconds": 1.7
+    },
+    {
+      "file": "bulk_0019.png",
+      "status": "saved",
+      "merchant": "PACKETMAIL PRO",
+      "category": "travel",
+      "total": 56.77,
+      "deductible": 56.77,
+      "missing": [],
+      "tokens": 1500,
+      "cost_usd": 0.00027699,
+      "seconds": 1.8
+    },
+    {
+      "file": "bulk_0020.pdf",
+      "status": "saved",
+      "merchant": "SKYPORT PARKING",
+      "category": "travel",
+      "total": 75.63,
+      "deductible": 75.63,
+      "missing": [],
+      "tokens": 1892,
+      "cost_usd": 0.0004799,
+      "seconds": 4.2
+    },
+    {
+      "file": "bulk_0021.pdf",
+      "status": "saved",
+      "merchant": "QUICKLUBE AUTO",
+      "category": "vehicle",
+      "total": 47.85,
+      "deductible": 47.85,
+      "missing": [],
+      "tokens": 1458,
+      "cost_usd": 0.0002633,
+      "seconds": 3.0
+    },
+    {
+      "file": "bulk_0022.png",
+      "status": "saved",
+      "merchant": "INKWELL STATIONERS",
+      "category": "office",
+      "total": 44.4,
+      "deductible": 44.4,
+      "missing": [],
+      "tokens": 1408,
+      "cost_usd": 0.00022339,
+      "seconds": 2.1
+    },
+    {
+      "file": "bulk_0023.jpg",
+      "status": "saved",
+      "merchant": "QUICKLUBE AUTO",
+      "category": "vehicle",
+      "total": 123.39,
+      "deductible": 123.39,
+      "missing": [],
+      "tokens": 1510,
+      "cost_usd": 0.00028959,
+      "seconds": 1.9
+    },
+    {
+      "file": "bulk_0024.jpg",
+      "status": "saved",
+      "merchant": "QUICKLUBE AUTO",
+      "category": "vehicle",
+      "total": 32.44,
+      "deductible": 32.44,
+      "missing": [],
+      "tokens": 1385,
+      "cost_usd": 0.00023469,
+      "seconds": 1.5
+    },
+    {
+      "file": "bulk_0025.jpg",
+      "status": "saved",
+      "merchant": "PACKETMAIL PRO",
+      "category": "software",
+      "total": 30.98,
+      "deductible": 30.98,
+      "missing": [],
+      "tokens": 1536,
+      "cost_usd": 0.00030259,
+      "seconds": 2.0
+    },
+    {
+      "file": "bulk_0026.jpg",
+      "status": "saved",
+      "merchant": "NIMBUS NOODLE BAR",
+      "category": "meals",
+      "total": 17.13,
+      "deductible": 8.56,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1410,
+      "cost_usd": 0.00022439,
+      "seconds": 1.7
+    },
+    {
+      "file": "bulk_0027.pdf",
+      "status": "saved",
+      "merchant": "PRAIRIE FUEL STOP",
+      "category": "vehicle",
+      "total": 143.29,
+      "deductible": 143.29,
+      "missing": [],
+      "tokens": 1428,
+      "cost_usd": 0.0002479,
+      "seconds": 3.6
+    },
+    {
+      "file": "bulk_0028.png",
+      "status": "saved",
+      "merchant": "QUICKLUBE AUTO",
+      "category": "vehicle",
+      "total": 30.7,
+      "deductible": 30.7,
+      "missing": [],
+      "tokens": 1471,
+      "cost_usd": 0.00027769,
+      "seconds": 1.6
+    },
+    {
+      "file": "bulk_0029.png",
+      "status": "saved",
+      "merchant": "SKETCHGRID STUDIO",
+      "category": "software",
+      "total": 31.86,
+      "deductible": 31.86,
+      "missing": [],
+      "tokens": 1352,
+      "cost_usd": 0.00020299,
+      "seconds": 1.4
+    },
+    {
+      "file": "bulk_0030.pdf",
+      "status": "saved",
+      "merchant": "TALLYBOOK APP",
+      "category": "software",
+      "total": 79.38,
+      "deductible": 79.38,
+      "missing": [],
+      "tokens": 1411,
+      "cost_usd": 0.0002394,
+      "seconds": 3.6
+    },
+    {
+      "file": "bulk_0031.jpg",
+      "status": "saved",
+      "merchant": "CORNER COPY CENTER",
+      "category": "office",
+      "total": 9.56,
+      "deductible": 9.56,
+      "missing": [],
+      "tokens": 1412,
+      "cost_usd": 0.00023379,
+      "seconds": 1.5
+    },
+    {
+      "file": "bulk_0032.png",
+      "status": "saved",
+      "merchant": "TALLYBOOK APP",
+      "category": "software",
+      "total": 71.39,
+      "deductible": 71.39,
+      "missing": [],
+      "tokens": 1428,
+      "cost_usd": 0.00024859,
+      "seconds": 1.6
+    },
+    {
+      "file": "bulk_0033.jpg",
+      "status": "saved",
+      "merchant": "PETAL & PAW STORE",
+      "category": "personal",
+      "total": 55.23,
+      "deductible": 0.0,
+      "missing": [],
+      "tokens": 2071,
+      "cost_usd": 0.00055489,
+      "seconds": 3.7
+    },
+    {
+      "file": "bulk_0034.jpg",
+      "status": "saved",
+      "merchant": "NIMBUS NOODLE BAR",
+      "category": "meals",
+      "total": 61.88,
+      "deductible": 30.94,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1461,
+      "cost_usd": 0.00024229,
+      "seconds": 2.0
+    },
+    {
+      "file": "bulk_0035.png",
+      "status": "saved",
+      "merchant": "PRAIRIE FUEL STOP",
+      "category": "vehicle",
+      "total": 72.95,
+      "deductible": 72.95,
+      "missing": [],
+      "tokens": 1396,
+      "cost_usd": 0.00024019,
+      "seconds": 1.6
+    },
+    {
+      "file": "bulk_0036.jpg",
+      "status": "saved",
+      "merchant": "OLIVE BRANCH CAFE",
+      "category": "meals",
+      "total": 53.58,
+      "deductible": 26.79,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1448,
+      "cost_usd": 0.00021979,
+      "seconds": 1.4
+    },
+    {
+      "file": "bulk_0037.jpg",
+      "status": "saved",
+      "merchant": "CORNER COPY CENTER",
+      "category": "office",
+      "total": 55.0,
+      "deductible": 55.0,
+      "missing": [],
+      "tokens": 1407,
+      "cost_usd": 0.00023809,
+      "seconds": 2.6
+    },
+    {
+      "file": "bulk_0038.jpg",
+      "status": "saved",
+      "merchant": "RIVERSTONE TAQUERIA",
+      "category": "meals",
+      "total": 19.06,
+      "deductible": 9.53,
+      "missing": [
+        "tip",
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1548,
+      "cost_usd": 0.00029339,
+      "seconds": 1.6
+    },
+    {
+      "file": "bulk_0039.jpg",
+      "status": "saved",
+      "merchant": "DESKLINE SUPPLY CO",
+      "category": "office",
+      "total": 48.02,
+      "deductible": 48.02,
+      "missing": [],
+      "tokens": 1315,
+      "cost_usd": 0.00018449,
+      "seconds": 1.2
+    },
+    {
+      "file": "bulk_0040.png",
+      "status": "saved",
+      "merchant": "TALLYBOOK APP",
+      "category": "software",
+      "total": 18.18,
+      "deductible": 18.18,
+      "missing": [],
+      "tokens": 1402,
+      "cost_usd": 0.00024319,
+      "seconds": 1.5
+    },
+    {
+      "file": "bulk_0041.png",
+      "status": "saved",
+      "merchant": "QUICKLUBE AUTO",
+      "category": "vehicle",
+      "total": 58.43,
+      "deductible": 58.43,
+      "missing": [],
+      "tokens": 1397,
+      "cost_usd": 0.00024069,
+      "seconds": 1.6
+    },
+    {
+      "file": "bulk_0042.jpg",
+      "status": "saved",
+      "merchant": "SKYPORT PARKING",
+      "category": "vehicle",
+      "total": 63.89,
+      "deductible": 63.89,
+      "missing": [],
+      "tokens": 1677,
+      "cost_usd": 0.00035789,
+      "seconds": 2.2
+    },
+    {
+      "file": "bulk_0043.jpg",
+      "status": "saved",
+      "merchant": "NIMBUS NOODLE BAR",
+      "category": "meals",
+      "total": 51.85,
+      "deductible": 25.93,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1464,
+      "cost_usd": 0.00024379,
+      "seconds": 1.5
+    },
+    {
+      "file": "bulk_0044.jpg",
+      "status": "saved",
+      "merchant": "INKWELL STATIONERS",
+      "category": "office",
+      "total": 27.34,
+      "deductible": 27.34,
+      "missing": [],
+      "tokens": 1440,
+      "cost_usd": 0.00024699,
+      "seconds": 1.7
+    },
+    {
+      "file": "bulk_0045.pdf",
+      "status": "saved",
+      "merchant": "QUICKLUBE AUTO",
+      "category": "vehicle",
+      "total": 157.14,
+      "deductible": 157.14,
+      "missing": [],
+      "tokens": 1515,
+      "cost_usd": 0.0002626,
+      "seconds": 3.6
+    },
+    {
+      "file": "bulk_0046.png",
+      "status": "saved",
+      "merchant": "PETAL & PAW STORE",
+      "category": "personal",
+      "total": 64.5,
+      "deductible": 0.0,
+      "missing": [],
+      "tokens": 1554,
+      "cost_usd": 0.00029639,
+      "seconds": 1.8
+    },
+    {
+      "file": "bulk_0047.pdf",
+      "status": "saved",
+      "merchant": "PRAIRIE FUEL STOP",
+      "category": "vehicle",
+      "total": 51.78,
+      "deductible": 51.78,
+      "missing": [],
+      "tokens": 1611,
+      "cost_usd": 0.0003398,
+      "seconds": 3.9
+    },
+    {
+      "file": "bulk_0048.pdf",
+      "status": "saved",
+      "merchant": "SKYPORT PARKING",
+      "category": "vehicle",
+      "total": 78.72,
+      "deductible": 78.72,
+      "missing": [],
+      "tokens": 1508,
+      "cost_usd": 0.0002591,
+      "seconds": 3.7
+    },
+    {
+      "file": "bulk_0049.pdf",
+      "status": "saved",
+      "merchant": "CITYLINK RAIL",
+      "category": "travel",
+      "total": 28.49,
+      "deductible": 28.49,
+      "missing": [],
+      "tokens": 1470,
+      "cost_usd": 0.0002765,
+      "seconds": 3.7
+    },
+    {
+      "file": "bulk_0050.jpg",
+      "status": "saved",
+      "merchant": "CITYLINK RAIL",
+      "category": "vehicle",
+      "total": 20.75,
+      "deductible": 20.75,
+      "missing": [],
+      "tokens": 1793,
+      "cost_usd": 0.00042429,
+      "seconds": 2.6
+    },
+    {
+      "file": "bulk_0051.jpg",
+      "status": "saved",
+      "merchant": "TALLYBOOK APP",
+      "category": "software",
+      "total": 87.62,
+      "deductible": 87.62,
+      "missing": [],
+      "tokens": 1401,
+      "cost_usd": 0.00021989,
+      "seconds": 1.7
+    },
+    {
+      "file": "bulk_0052.jpg",
+      "status": "saved",
+      "merchant": "CORNER COPY CENTER",
+      "category": "office",
+      "total": 13.08,
+      "deductible": 13.08,
+      "missing": [],
+      "tokens": 1479,
+      "cost_usd": 0.00026729,
+      "seconds": 1.6
+    },
+    {
+      "file": "bulk_0053.png",
+      "status": "saved",
+      "merchant": "PRAIRIE FUEL STOP",
+      "category": "vehicle",
+      "total": 127.26,
+      "deductible": 127.26,
+      "missing": [],
+      "tokens": 1428,
+      "cost_usd": 0.00024099,
+      "seconds": 2.2
+    },
+    {
+      "file": "bulk_0054.jpg",
+      "status": "saved",
+      "merchant": "PETAL & PAW STORE",
+      "category": "personal",
+      "total": 48.45,
+      "deductible": 0.0,
+      "missing": [],
+      "tokens": 1791,
+      "cost_usd": 0.00042249,
+      "seconds": 3.5
+    },
+    {
+      "file": "bulk_0055.jpg",
+      "status": "saved",
+      "merchant": "OLIVE BRANCH CAFE",
+      "category": "meals",
+      "total": 25.01,
+      "deductible": 12.51,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1475,
+      "cost_usd": 0.00027209,
+      "seconds": 1.6
+    },
+    {
+      "file": "bulk_0056.jpg",
+      "status": "saved",
+      "merchant": "INKWELL STATIONERS",
+      "category": "office",
+      "total": 43.65,
+      "deductible": 43.65,
+      "missing": [],
+      "tokens": 1408,
+      "cost_usd": 0.00023099,
+      "seconds": 2.9
+    },
+    {
+      "file": "bulk_0057.pdf",
+      "status": "saved",
+      "merchant": "QUICKLUBE AUTO",
+      "category": "vehicle",
+      "total": 67.37,
+      "deductible": 67.37,
+      "missing": [],
+      "tokens": 1276,
+      "cost_usd": 0.0001723,
+      "seconds": 3.2
+    },
+    {
+      "file": "bulk_0058.png",
+      "status": "saved",
+      "merchant": "SALT & EMBER GRILL",
+      "category": "meals",
+      "total": 24.62,
+      "deductible": 12.31,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1526,
+      "cost_usd": 0.00028999,
+      "seconds": 1.8
+    },
+    {
+      "file": "bulk_0059.png",
+      "status": "saved",
+      "merchant": "TALLYBOOK APP",
+      "category": "software",
+      "total": 19.13,
+      "deductible": 19.13,
+      "missing": [],
+      "tokens": 1437,
+      "cost_usd": 0.00026069,
+      "seconds": 1.5
+    },
+    {
+      "file": "bulk_0060.jpg",
+      "status": "saved",
+      "merchant": "NIMBUS NOODLE BAR",
+      "category": "meals",
+      "total": 38.81,
+      "deductible": 19.41,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1566,
+      "cost_usd": 0.00027879,
+      "seconds": 1.7
+    },
+    {
+      "file": "bulk_0061.jpg",
+      "status": "saved",
+      "merchant": "LITTLE HARBOR DELI",
+      "category": "meals",
+      "total": 36.32,
+      "deductible": 18.16,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1478,
+      "cost_usd": 0.00025839,
+      "seconds": 2.0
+    },
+    {
+      "file": "bulk_0062.jpg",
+      "status": "saved",
+      "merchant": "BLUEWAY SHUTTLE",
+      "category": "travel",
+      "total": 74.69,
+      "deductible": 74.69,
+      "missing": [],
+      "tokens": 1704,
+      "cost_usd": 0.00037139,
+      "seconds": 3.4
+    },
+    {
+      "file": "bulk_0063.pdf",
+      "status": "saved",
+      "merchant": "SALT & EMBER GRILL",
+      "category": "meals",
+      "total": 41.04,
+      "deductible": 20.52,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1515,
+      "cost_usd": 0.0002914,
+      "seconds": 5.0
+    },
+    {
+      "file": "bulk_0064.jpg",
+      "status": "saved",
+      "merchant": "INKWELL STATIONERS",
+      "category": "office",
+      "total": 10.13,
+      "deductible": 10.13,
+      "missing": [],
+      "tokens": 1434,
+      "cost_usd": 0.00025919,
+      "seconds": 2.2
+    },
+    {
+      "file": "bulk_0065.jpg",
+      "status": "saved",
+      "merchant": "OLIVE BRANCH CAFE",
+      "category": "meals",
+      "total": 16.82,
+      "deductible": 8.41,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1425,
+      "cost_usd": 0.00024709,
+      "seconds": 1.4
+    },
+    {
+      "file": "bulk_0066.pdf",
+      "status": "saved",
+      "merchant": "NIMBUS NOODLE BAR",
+      "category": "meals",
+      "total": 22.47,
+      "deductible": 11.23,
+      "missing": [
+        "tip",
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1803,
+      "cost_usd": 0.000399,
+      "seconds": 3.7
+    },
+    {
+      "file": "bulk_0067.jpg",
+      "status": "saved",
+      "merchant": "TALLYBOOK APP",
+      "category": "software",
+      "total": 28.57,
+      "deductible": 28.57,
+      "missing": [],
+      "tokens": 1382,
+      "cost_usd": 0.00021799,
+      "seconds": 1.6
+    },
+    {
+      "file": "bulk_0068.png",
+      "status": "saved",
+      "merchant": "PACKETMAIL PRO",
+      "category": "software",
+      "total": 28.74,
+      "deductible": 28.74,
+      "missing": [],
+      "tokens": 1700,
+      "cost_usd": 0.00037699,
+      "seconds": 2.4
+    },
+    {
+      "file": "bulk_0069.png",
+      "status": "saved",
+      "merchant": "QUICKLUBE AUTO",
+      "category": "vehicle",
+      "total": 113.03,
+      "deductible": 113.03,
+      "missing": [],
+      "tokens": 1454,
+      "cost_usd": 0.00025399,
+      "seconds": 1.6
+    },
+    {
+      "file": "bulk_0070.jpg",
+      "status": "saved",
+      "merchant": "INKWELL STATIONERS",
+      "category": "office",
+      "total": 40.7,
+      "deductible": 40.7,
+      "missing": [],
+      "tokens": 1441,
+      "cost_usd": 0.00023989,
+      "seconds": 1.7
+    },
+    {
+      "file": "bulk_0071.jpg",
+      "status": "saved",
+      "merchant": "NIMBUS NOODLE BAR",
+      "category": "meals",
+      "total": 32.29,
+      "deductible": 16.14,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1608,
+      "cost_usd": 0.00032339,
+      "seconds": 1.9
+    },
+    {
+      "file": "bulk_0072.jpg",
+      "status": "saved",
+      "merchant": "SKETCHGRID STUDIO",
+      "category": "software",
+      "total": 79.78,
+      "deductible": 79.78,
+      "missing": [],
+      "tokens": 1499,
+      "cost_usd": 0.00028409,
+      "seconds": 2.2
+    },
+    {
+      "file": "bulk_0073.png",
+      "status": "saved",
+      "merchant": "RIVERSTONE TAQUERIA",
+      "category": "meals",
+      "total": 20.6,
+      "deductible": 10.3,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1562,
+      "cost_usd": 0.00031559,
+      "seconds": 1.7
+    },
+    {
+      "file": "bulk_0074.jpg",
+      "status": "saved",
+      "merchant": "INKWELL STATIONERS",
+      "category": "office",
+      "total": 73.31,
+      "deductible": 73.31,
+      "missing": [],
+      "tokens": 1367,
+      "cost_usd": 0.00020289,
+      "seconds": 1.3
+    },
+    {
+      "file": "bulk_0075.jpg",
+      "status": "saved",
+      "merchant": "CORNER COPY CENTER",
+      "category": "office",
+      "total": 69.98,
+      "deductible": 69.98,
+      "missing": [],
+      "tokens": 1410,
+      "cost_usd": 0.00022439,
+      "seconds": 1.9
+    },
+    {
+      "file": "bulk_0076.jpg",
+      "status": "saved",
+      "merchant": "CITYLINK RAIL",
+      "category": "travel",
+      "total": 54.24,
+      "deductible": 54.24,
+      "missing": [],
+      "tokens": 1552,
+      "cost_usd": 0.00030299,
+      "seconds": 3.2
+    },
+    {
+      "file": "bulk_0077.jpg",
+      "status": "saved",
+      "merchant": "SKETCHGRID STUDIO",
+      "category": "software",
+      "total": 79.0,
+      "deductible": 79.0,
+      "missing": [],
+      "tokens": 1407,
+      "cost_usd": 0.00023809,
+      "seconds": 1.8
+    },
+    {
+      "file": "bulk_0078.jpg",
+      "status": "saved",
+      "merchant": "NIMBUS NOODLE BAR",
+      "category": "meals",
+      "total": 43.0,
+      "deductible": 21.5,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1526,
+      "cost_usd": 0.00027479,
+      "seconds": 1.9
+    },
+    {
+      "file": "bulk_0079.jpg",
+      "status": "saved",
+      "merchant": "HOMEBODY GOODS",
+      "category": "personal",
+      "total": 11.66,
+      "deductible": 0.0,
+      "missing": [],
+      "tokens": 1937,
+      "cost_usd": 0.00051069,
+      "seconds": 3.0
+    },
+    {
+      "file": "bulk_0080.jpg",
+      "status": "saved",
+      "merchant": "CORNER COPY CENTER",
+      "category": "office",
+      "total": 44.36,
+      "deductible": 44.36,
+      "missing": [],
+      "tokens": 1332,
+      "cost_usd": 0.00020059,
+      "seconds": 1.4
+    },
+    {
+      "file": "bulk_0081.jpg",
+      "status": "saved",
+      "merchant": "TALLYBOOK APP",
+      "category": "software",
+      "total": 61.97,
+      "deductible": 61.97,
+      "missing": [],
+      "tokens": 1479,
+      "cost_usd": 0.00027409,
+      "seconds": 1.6
+    },
+    {
+      "file": "bulk_0082.png",
+      "status": "saved",
+      "merchant": "HOMEBODY GOODS",
+      "category": "personal",
+      "total": 59.06,
+      "deductible": 0.0,
+      "missing": [],
+      "tokens": 1524,
+      "cost_usd": 0.00028139,
+      "seconds": 1.8
+    },
+    {
+      "file": "bulk_0083.jpg",
+      "status": "saved",
+      "merchant": "NIMBUS NOODLE BAR",
+      "category": "meals",
+      "total": 22.55,
+      "deductible": 11.28,
+      "missing": [
+        "tip",
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1564,
+      "cost_usd": 0.00029379,
+      "seconds": 1.7
+    },
+    {
+      "file": "bulk_0084.png",
+      "status": "saved",
+      "merchant": "LITTLE HARBOR DELI",
+      "category": "meals",
+      "total": 17.22,
+      "deductible": 8.61,
+      "missing": [
+        "tip",
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1635,
+      "cost_usd": 0.00033689,
+      "seconds": 1.7
+    },
+    {
+      "file": "bulk_0085.jpg",
+      "status": "saved",
+      "merchant": "TALLYBOOK APP",
+      "category": "travel",
+      "total": 12.21,
+      "deductible": 12.21,
+      "missing": [],
+      "tokens": 1548,
+      "cost_usd": 0.00031619,
+      "seconds": 1.9
+    },
+    {
+      "file": "bulk_0086.jpg",
+      "status": "saved",
+      "merchant": "BLUEWAY SHUTTLE",
+      "category": "travel",
+      "total": 77.45,
+      "deductible": 77.45,
+      "missing": [],
+      "tokens": 1534,
+      "cost_usd": 0.00028639,
+      "seconds": 2.0
+    },
+    {
+      "file": "bulk_0087.jpg",
+      "status": "saved",
+      "merchant": "PACKETMAIL PRO",
+      "category": "software",
+      "total": 86.75,
+      "deductible": 86.75,
+      "missing": [],
+      "tokens": 1470,
+      "cost_usd": 0.00025439,
+      "seconds": 1.5
+    },
+    {
+      "file": "bulk_0088.png",
+      "status": "saved",
+      "merchant": "OLIVE BRANCH CAFE",
+      "category": "meals",
+      "total": 21.14,
+      "deductible": 10.57,
+      "missing": [
+        "tip",
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1823,
+      "cost_usd": 0.00040729,
+      "seconds": 2.4
+    },
+    {
+      "file": "bulk_0089.jpg",
+      "status": "saved",
+      "merchant": "PACKETMAIL PRO",
+      "category": "software",
+      "total": 62.76,
+      "deductible": 62.76,
+      "missing": [],
+      "tokens": 1688,
+      "cost_usd": 0.00037859,
+      "seconds": 2.0
+    },
+    {
+      "file": "bulk_0090.jpg",
+      "status": "saved",
+      "merchant": "RIVERSTONE TAQUERIA",
+      "category": "meals",
+      "total": 35.71,
+      "deductible": 17.86,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1521,
+      "cost_usd": 0.00027989,
+      "seconds": 2.7
+    },
+    {
+      "file": "bulk_0091.jpg",
+      "status": "saved",
+      "merchant": "PACKETMAIL PRO",
+      "category": "software",
+      "total": 59.43,
+      "deductible": 59.43,
+      "missing": [],
+      "tokens": 1420,
+      "cost_usd": 0.00025219,
+      "seconds": 2.3
+    },
+    {
+      "file": "bulk_0092.jpg",
+      "status": "saved",
+      "merchant": "BLUEWAY SHUTTLE",
+      "category": "travel",
+      "total": 51.92,
+      "deductible": 51.92,
+      "missing": [],
+      "tokens": 1599,
+      "cost_usd": 0.00032649,
+      "seconds": 2.2
+    },
+    {
+      "file": "bulk_0093.jpg",
+      "status": "saved",
+      "merchant": "PETAL & PAW STORE",
+      "category": "personal",
+      "total": 66.04,
+      "deductible": 0.0,
+      "missing": [],
+      "tokens": 1655,
+      "cost_usd": 0.00034689,
+      "seconds": 3.0
+    },
+    {
+      "file": "bulk_0094.jpg",
+      "status": "saved",
+      "merchant": "RIVERSTONE TAQUERIA",
+      "category": "meals",
+      "total": 16.81,
+      "deductible": 8.4,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1534,
+      "cost_usd": 0.00030159,
+      "seconds": 1.7
+    },
+    {
+      "file": "bulk_0095.jpg",
+      "status": "saved",
+      "merchant": "TALLYBOOK APP",
+      "category": "software",
+      "total": 51.15,
+      "deductible": 51.15,
+      "missing": [],
+      "tokens": 1429,
+      "cost_usd": 0.00025669,
+      "seconds": 1.7
+    },
+    {
+      "file": "bulk_0096.jpg",
+      "status": "saved",
+      "merchant": "DESKLINE SUPPLY CO",
+      "category": "office",
+      "total": 20.98,
+      "deductible": 20.98,
+      "missing": [],
+      "tokens": 1576,
+      "cost_usd": 0.00031579,
+      "seconds": 2.2
+    },
+    {
+      "file": "bulk_0097.pdf",
+      "status": "saved",
+      "merchant": "RIVERSTONE TAQUERIA",
+      "category": "meals",
+      "total": 41.21,
+      "deductible": 20.61,
+      "missing": [
+        "tip",
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1515,
+      "cost_usd": 0.000263,
+      "seconds": 2.9
+    },
+    {
+      "file": "bulk_0098.jpg",
+      "status": "saved",
+      "merchant": "PRAIRIE FUEL STOP",
+      "category": "vehicle",
+      "total": 69.83,
+      "deductible": 69.83,
+      "missing": [],
+      "tokens": 1332,
+      "cost_usd": 0.00020059,
+      "seconds": 1.4
+    },
+    {
+      "file": "bulk_0099.jpg",
+      "status": "saved",
+      "merchant": "SALT & EMBER GRILL",
+      "category": "meals",
+      "total": 33.36,
+      "deductible": 16.68,
+      "missing": [
+        "tip",
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1620,
+      "cost_usd": 0.00032179,
+      "seconds": 2.0
+    },
+    {
+      "file": "bulk_0100.jpg",
+      "status": "saved",
+      "merchant": "INKWELL STATIONERS",
+      "category": "office",
+      "total": 66.1,
+      "deductible": 66.1,
+      "missing": [],
+      "tokens": 1491,
+      "cost_usd": 0.00026489,
+      "seconds": 1.6
+    },
+    {
+      "file": "bulk_0101.jpg",
+      "status": "saved",
+      "merchant": "CORNER COPY CENTER",
+      "category": "office",
+      "total": 48.2,
+      "deductible": 48.2,
+      "missing": [],
+      "tokens": 1365,
+      "cost_usd": 0.00020189,
+      "seconds": 1.5
+    },
+    {
+      "file": "bulk_0102.png",
+      "status": "saved",
+      "merchant": "OLIVE BRANCH CAFE",
+      "category": "meals",
+      "total": 33.8,
+      "deductible": 16.9,
+      "missing": [
+        "tip",
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1544,
+      "cost_usd": 0.00029179,
+      "seconds": 1.9
+    },
+    {
+      "file": "bulk_0103.jpg",
+      "status": "saved",
+      "merchant": "INKWELL STATIONERS",
+      "category": "office",
+      "total": 60.44,
+      "deductible": 60.44,
+      "missing": [],
+      "tokens": 1500,
+      "cost_usd": 0.00026939,
+      "seconds": 1.9
+    },
+    {
+      "file": "bulk_0104.jpg",
+      "status": "saved",
+      "merchant": "PRAIRIE FUEL STOP",
+      "category": "vehicle",
+      "total": 158.64,
+      "deductible": 158.64,
+      "missing": [],
+      "tokens": 1551,
+      "cost_usd": 0.00029489,
+      "seconds": 1.7
+    },
+    {
+      "file": "bulk_0105.pdf",
+      "status": "saved",
+      "merchant": "SALT & EMBER GRILL",
+      "category": "meals",
+      "total": 18.52,
+      "deductible": 9.26,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1326,
+      "cost_usd": 0.0002037,
+      "seconds": 2.8
+    },
+    {
+      "file": "bulk_0106.pdf",
+      "status": "saved",
+      "merchant": "BLUEWAY SHUTTLE",
+      "category": "travel",
+      "total": 19.21,
+      "deductible": 19.21,
+      "missing": [],
+      "tokens": 1483,
+      "cost_usd": 0.000283,
+      "seconds": 3.3
+    },
+    {
+      "file": "bulk_0107.jpg",
+      "status": "saved",
+      "merchant": "CORNER COPY CENTER",
+      "category": "office",
+      "total": 12.21,
+      "deductible": 12.21,
+      "missing": [],
+      "tokens": 1427,
+      "cost_usd": 0.00024129,
+      "seconds": 1.5
+    },
+    {
+      "file": "bulk_0108.jpg",
+      "status": "saved",
+      "merchant": "NIMBUS NOODLE BAR",
+      "category": "meals",
+      "total": 18.47,
+      "deductible": 9.23,
+      "missing": [
+        "tip",
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1732,
+      "cost_usd": 0.00037779,
+      "seconds": 2.3
+    },
+    {
+      "file": "bulk_0109.png",
+      "status": "saved",
+      "merchant": "SKYPORT PARKING",
+      "category": "vehicle",
+      "total": 74.43,
+      "deductible": 74.43,
+      "missing": [],
+      "tokens": 1639,
+      "cost_usd": 0.00033889,
+      "seconds": 2.3
+    },
+    {
+      "file": "bulk_0110.jpg",
+      "status": "saved",
+      "merchant": "SALT & EMBER GRILL",
+      "category": "meals",
+      "total": 4.18,
+      "deductible": 2.09,
+      "missing": [
+        "tip",
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1499,
+      "cost_usd": 0.00026889,
+      "seconds": 1.5
+    },
+    {
+      "file": "bulk_0111.jpg",
+      "status": "saved",
+      "merchant": "NIMBUS NOODLE BAR",
+      "category": "meals",
+      "total": 13.12,
+      "deductible": 6.56,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1434,
+      "cost_usd": 0.00024399,
+      "seconds": 1.6
+    },
+    {
+      "file": "bulk_0112.pdf",
+      "status": "saved",
+      "merchant": "SKYPORT PARKING",
+      "category": "travel",
+      "total": 64.97,
+      "deductible": 64.97,
+      "missing": [],
+      "tokens": 1551,
+      "cost_usd": 0.0003094,
+      "seconds": 3.1
+    },
+    {
+      "file": "bulk_0113.jpg",
+      "status": "saved",
+      "merchant": "RIVERSTONE TAQUERIA",
+      "category": "meals",
+      "total": 22.51,
+      "deductible": 11.26,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1547,
+      "cost_usd": 0.00030809,
+      "seconds": 2.2
+    },
+    {
+      "file": "bulk_0114.pdf",
+      "status": "saved",
+      "merchant": "INKWELL STATIONERS",
+      "category": "office",
+      "total": 43.94,
+      "deductible": 43.94,
+      "missing": [],
+      "tokens": 1335,
+      "cost_usd": 0.0002014,
+      "seconds": 6.6
+    },
+    {
+      "file": "bulk_0115.pdf",
+      "status": "saved",
+      "merchant": "DESKLINE SUPPLY CO",
+      "category": "office",
+      "total": 31.24,
+      "deductible": 31.24,
+      "missing": [],
+      "tokens": 1488,
+      "cost_usd": 0.0002847,
+      "seconds": 5.1
+    },
+    {
+      "file": "bulk_0116.pdf",
+      "status": "saved",
+      "merchant": "SALT & EMBER GRILL",
+      "category": "meals",
+      "total": 56.6,
+      "deductible": 28.3,
+      "missing": [
+        "business_purpose",
+        "attendees"
+      ],
+      "tokens": 1522,
+      "cost_usd": 0.0002737,
+      "seconds": 5.5
+    },
+    {
+      "file": "bulk_0117.jpg",
+      "status": "saved",
+      "merchant": "QUICKLUBE AUTO",
+      "category": "vehicle",
+      "total": 94.71,
+      "deductible": 94.71,
+      "missing": [],
+      "tokens": 1460,
+      "cost_usd": 0.00026459,
+      "seconds": 1.8
+    },
+    {
+      "file": "bulk_0118.pdf",
+      "status": "saved",
+      "merchant": "SKYPORT PARKING",
+      "category": "travel",
+      "total": 39.47,
+      "deductible": 39.47,
+      "missing": [],
+      "tokens": 1486,
+      "cost_usd": 0.0002837,
+      "seconds": 6.0
+    },
+    {
+      "file": "bulk_0119.pdf",
+      "status": "saved",
+      "merchant": "SKYPORT PARKING",
+      "category": "travel",
+      "total": 44.8,
+      "deductible": 44.8,
+      "missing": [],
+      "tokens": 1655,
+      "cost_usd": 0.0003682,
+      "seconds": 6.9
+    },
+    {
+      "file": "bulk_0120.jpg",
+      "status": "saved",
+      "merchant": "CITYLINK RAIL",
+      "category": "travel",
+      "total": 67.52,
+      "deductible": 67.52,
+      "missing": [],
+      "tokens": 1628,
+      "cost_usd": 0.00033339,
+      "seconds": 2.7
+    }
+  ]
+}
